@@ -1,7 +1,12 @@
-﻿namespace Soluzione;
+﻿namespace Library;
 
 public class Recensione
 {
+    public Recensione()
+    {
+        Valore = 3;
+    }
+
     private int _valore;
     public Film Film { get; set; }
     public Iscritto Iscritto { get; set; }

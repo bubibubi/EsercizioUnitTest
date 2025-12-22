@@ -1,4 +1,4 @@
-﻿namespace Soluzione;
+﻿namespace Library;
 
 public class Artista
 {
